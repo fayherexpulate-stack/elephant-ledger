@@ -1,0 +1,10 @@
+{
+  "version": "v1.0",
+  "account_usdt": 10000.0,
+  "notional_usdt": 1000.0,
+  "lev_major": 3.0,
+  "lev_other": 2.0,
+  "disaster_stop_pct": 12.0,
+  "liq_mult": 2.0,
+  "max_positions": 8
+}
