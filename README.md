@@ -46,6 +46,7 @@ git clone https://github.com/fayherexpulate-stack/elephant-ledger && cd elephant
 - 止损用信号源自带的；没有或超过 12% 的，用 12% 止损。
 - 按开仓时估算，强平距离至少是止损距离的 2 倍。
 - 同一个币只持有一个仓位；最多同时 8 个仓位；不跟加仓。
+- 信号自带目标价时：现价已经到了目标，或剩余空间不够付进出成本的，不开仓（记为 `skip`，原因 `target_reached`）。
 
 ## 成交怎么模拟
 
